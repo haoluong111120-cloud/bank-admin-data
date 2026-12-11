@@ -1,6 +1,19 @@
 {
   "customers": [],
   "removedCustomers": [],
-  "transactions": [],
-  "updatedAt": null
+  "transactions": [
+    {
+      "id": "TXN7777",
+      "time": "2026-12-11 12:50",
+      "date": "2026-12-11",
+      "sender": "KH00001",
+      "recipient": "KH00002",
+      "type": "Chuyển khoản",
+      "amountValue": 1234000,
+      "amount": "-1,234,000 VND",
+      "isDebit": true,
+      "status": "Thành công"
+    }
+  ],
+  "updatedAt": "2026-12-11T05:50:23.238Z"
 }
